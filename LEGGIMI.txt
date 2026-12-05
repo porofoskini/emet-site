@@ -18,6 +18,4 @@ Pagine
 
 Ancora da completare (cercare le parentesi quadre nelle pagine)
   [EMAIL EMET]          contatti.html
-  [LOGO FORMALINE]      index.html, rete.html (mettere il file in assets e sostituire il riquadro)
-  [SITO VISIONAIR]      rete.html
   Foto dei membri       persone.html (ora mostra le iniziali)
