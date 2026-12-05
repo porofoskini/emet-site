@@ -1,0 +1,23 @@
+EMET — sito web (bozza)
+
+Sito statico: 9 pagine HTML, nessun programma da installare.
+Per vederlo: aprire index.html nel browser.
+Per pubblicarlo: caricare l'intera cartella (pagine + cartella assets) sullo spazio web.
+I caratteri tipografici (Newsreader, Inter, JetBrains Mono) arrivano da Google Fonts: serve la connessione.
+
+Pagine
+  index.html            Home
+  chi-siamo.html        Chi siamo (manifesto, come lavoriamo)
+  persone.html          Le persone
+  pensiero.html         Il pensiero (deleghe e atrofie, epistemia, quadri internazionali)
+  ambiti.html           Ambiti d'azione
+  democrazia-2-0.html   Democrazia 2.0
+  formazione.html       Formazione
+  rete.html             La rete (VisiOnAir ETS, Formaline)
+  contatti.html         Contatti
+
+Ancora da completare (cercare le parentesi quadre nelle pagine)
+  [EMAIL EMET]          contatti.html
+  [LOGO FORMALINE]      index.html, rete.html (mettere il file in assets e sostituire il riquadro)
+  [SITO VISIONAIR]      rete.html
+  Foto dei membri       persone.html (ora mostra le iniziali)
