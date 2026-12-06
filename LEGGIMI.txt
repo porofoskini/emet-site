@@ -15,7 +15,6 @@ Pagine
   formazione.html       Formazione
   rete.html             La rete (VisiOnAir ETS, Formaline)
   contatti.html         Contatti
-  privacy.html          Informativa privacy (bozza da validare)
   404.html              Pagina non trovata
 
 File di supporto
@@ -30,6 +29,6 @@ Se cambia l'indirizzo del sito (dominio proprio):
 
 Ancora da completare
   Email EMET                                contatti.html (per ora solo il contatto VisiOnAir)
-  [DA COMPLETARE: denominazione e recapito] privacy.html (titolare del trattamento)
+  Pagina privacy                            non pubblicata; bozza in ../privacy-bozza.html (titolare da inserire, testo da validare)
   Foto dei membri                           persone.html (ora mostra le iniziali)
   Dati dell'ente (denominazione, sede, CF/P.IVA) nel footer, se EMET è un soggetto giuridico
