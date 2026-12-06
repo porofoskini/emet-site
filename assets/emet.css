@@ -207,3 +207,16 @@ a.has-border:hover{border-color:#5EC8D6!important}
 .nav-links a{white-space:nowrap}
 @media (min-width:701px) and (max-width:1100px){.nav-cta{display:none}}
 .footer-links{flex-wrap:wrap;gap:8px 20px}
+
+/* Home: golem e deleghe */
+.v2 .golem{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.v2 .golem-words p{margin:0 0 8px;display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.v2 .golem-words .he{font:400 72px/1.1 var(--serif);color:var(--paper)}
+.v2 .golem-words .dim .he{color:rgba(233,241,242,.3)}
+.v2 .golem-words .gloss{font:20px var(--serif);color:var(--muted)}
+.v2 h2 em{color:var(--orange)}
+.v2 .atrofia{color:var(--orange)!important;font-size:15px!important}
+.v2 .copy+.inline-link{display:inline-block;margin-top:18px;color:var(--orange);font-weight:600;text-decoration:none}
+.v2 .section-head .inline-link{display:inline-block;margin-top:18px;color:var(--orange);font-weight:600;text-decoration:none}
+@media(max-width:700px){.v2 .golem{grid-template-columns:1fr;gap:28px}.v2 .golem-words .he{font-size:56px}}
+.v2 .faculty .number{text-transform:uppercase}
