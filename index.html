@@ -3,12 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EMET — Home</title>
-<meta name="description" content="EMET, think tank su intelligenza artificiale, educazione e società. In rete con VisiOnAir ETS e Formaline.">
+<title>EMET — Think tank su IA, educazione e società</title>
+<meta name="description" content="EMET è un think tank su intelligenza artificiale, educazione e società: formazione, metodo e ricerca per la scuola, il lavoro e la cittadinanza.">
+<link rel="canonical" href="https://porofoskini.github.io/emet-site/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="EMET">
+<meta property="og:title" content="EMET — Think tank su IA, educazione e società">
+<meta property="og:description" content="EMET è un think tank su intelligenza artificiale, educazione e società: formazione, metodo e ricerca per la scuola, il lavoro e la cittadinanza.">
+<meta property="og:url" content="https://porofoskini.github.io/emet-site/">
+<meta property="og:image" content="https://porofoskini.github.io/emet-site/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/emet-icona.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#07141A">
+<link rel="stylesheet" href="assets/emet.css">
 <style>
 body{margin:0;background:#07141A}
 a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
@@ -17,14 +28,16 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 <style>html{scroll-behavior:smooth} img{max-width:100%}</style>
 </head>
 <body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
 <div style="background: #07141A; color: #E9F1F2; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 <header style="background: #07141A; color: #E9F1F2; font-family: Inter, system-ui, sans-serif; border-bottom: 1px solid rgba(94,200,214,.16)">
-<nav style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<nav aria-label="Principale" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="index.html" style="display: flex; align-items: center; gap: 14px; color: #E9F1F2; text-decoration: none" aria-label="EMET, home">
 <svg width="34" height="40" viewBox="30 4 100 152" aria-hidden="true"><circle cx="80" cy="38" r="24" fill="none" stroke="#E9F1F2" stroke-width="9"></circle><circle cx="80" cy="29" r="7" fill="#E07A1F"></circle><path d="M36 150 L44 78 Q45 72 51 72 H109 Q115 72 116 78 L124 150" fill="none" stroke="#E9F1F2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 <span style="font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 26px; letter-spacing: 6px"><span style="color: #E07A1F">E</span>MET</span>
 </a>
-<div style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 14px; font-weight: 500; letter-spacing: .02em">
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principale">Menu</button>
+<div class="nav-links" id="menu-principale" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 14px; font-weight: 500; letter-spacing: .02em">
 <a href="chi-siamo.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Chi siamo</a>
 <a href="pensiero.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Il pensiero</a>
 <a href="ambiti.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Ambiti</a>
@@ -32,23 +45,25 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 <a href="rete.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">La rete</a>
 <a href="contatti.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Contatti</a>
 </div>
-<a href="contatti.html" style="font-size: 14px; font-weight: 600; padding: 11px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border: 1px solid #E07A1F; color: #F4A05A; border-radius: 2px; text-decoration: none">Collabora con noi</a>
+<a href="contatti.html" class="nav-cta" style="font-size: 14px; font-weight: 600; padding: 11px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border: 1px solid #E07A1F; color: #F4A05A; border-radius: 2px; text-decoration: none">Richiedi un percorso</a>
 </nav>
 </header>
+<main id="contenuto">
 
 <section class="grid-bg" style="position: relative; overflow: hidden; border-bottom: 1px solid rgba(94,200,214,.16)">
-<div aria-hidden="true" style="position: absolute; right: -40px; top: 40px; font-family: Newsreader, Georgia, serif; font-size: 420px; line-height: 1; color: rgba(94,200,214,.06); pointer-events: none">אמת</div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 72px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center; position: relative">
+<div aria-hidden="true" style="position: absolute; right: -40px; top: 40px; font-family: Newsreader, Georgia, serif; font-size: 420px; line-height: 1; color: rgba(94,200,214,.06); pointer-events: none"><span lang="he" dir="rtl">אמת</span></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 112px) 32px clamp(48px, 9vw, 72px); display: flex; flex-wrap: wrap; gap: 64px; align-items: center; position: relative">
 <div style="flex: 999 1 560px; min-width: 0">
 <p style="margin: 0 0 28px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #5EC8D6">Think tank · Intelligenza artificiale · Educazione · Società</p>
 <h1 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(48px, 6.4vw, 92px); line-height: 1.02; letter-spacing: -.02em">La cognizione<br>non si <em style="color: #F4A05A">delega</em>.</h1>
-<p style="margin: 32px 0 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #B9CBCF">Lavoriamo con l’IA ogni giorno. Studiamo l’IA. Riflettiamo su come sta cambiando e cambierà il nostro mondo. Siamo fisici, ingegneri, artisti, giornalisti, formatori. Cerchiamo di comprendere e governare le trasformazioni che l’IA impone al nostro modo di pensare, e lo traduciamo in formazione, metodo e ricerca per la scuola, il lavoro e la cittadinanza.</p>
+<p style="margin: 28px 0 0; max-width: 640px; font-family: Newsreader, Georgia, serif; font-size: 28px; line-height: 1.25; color: #E9F1F2">Formazione, metodo e ricerca sull’IA per la scuola, il lavoro e la cittadinanza.</p>
+<p style="margin: 20px 0 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #B9CBCF">Lavoriamo con l’IA ogni giorno. Studiamo l’IA. Riflettiamo su come sta cambiando e cambierà il nostro mondo. Siamo fisici, ingegneri, artisti, giornalisti, formatori. Cerchiamo di comprendere e governare le trasformazioni che l’IA impone al nostro modo di pensare, e lo traduciamo in formazione, metodo e ricerca per la scuola, il lavoro e la cittadinanza.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 44px">
 <a href="chi-siamo.html" style="background: #E07A1F; color: #07141A; font-weight: 600; font-size: 15px; padding: 15px 26px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 2px">Leggi il manifesto</a>
 <a href="formazione.html" style="border: 1px solid rgba(233,241,242,.35); font-weight: 500; font-size: 15px; padding: 15px 26px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 2px">Porta EMET nella tua scuola</a>
 </div>
 </div>
-<div style="flex: 1 1 320px; display: flex; justify-content: center">
+<div class="hero-art" style="flex: 1 1 320px; display: flex; justify-content: center">
 <svg viewBox="0 0 360 360" width="360" height="360" style="max-width: 100%; height: auto" aria-hidden="true">
 <circle cx="180" cy="180" r="170" fill="none" stroke="rgba(94,200,214,.35)" stroke-width="1"></circle>
 <circle cx="180" cy="180" r="128" fill="none" stroke="rgba(94,200,214,.22)" stroke-width="1" stroke-dasharray="2 6"></circle>
@@ -67,30 +82,30 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </div>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 64px">
 <div style="border-top: 1px solid rgba(94,200,214,.2); padding-top: 28px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 28px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .16em; color: #9DB3B8">LA DOMANDA</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .16em; color: #9DB3B8">LA DOMANDA</span>
 <span style="font-family: Newsreader, Georgia, serif; font-size: 36px; line-height: 1.2">Potenziare il pensiero <em style="color: #F4A05A">o impoverirlo?</em></span>
 </div>
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 96px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 112px) 32px clamp(48px, 9vw, 96px); display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px; font-family: Newsreader, Georgia, serif">
-<div style="display: flex; align-items: baseline; gap: 20px"><span style="font-size: 72px; line-height: 1.1">אמת</span><span style="font-size: 20px; color: #9DB3B8">emet · verità</span></div>
-<div style="display: flex; align-items: baseline; gap: 20px"><span style="font-size: 72px; line-height: 1.1; color: rgba(233,241,242,.3)">מת</span><span style="font-size: 20px; color: #6F878D">met · morto</span></div>
+<div style="display: flex; align-items: baseline; gap: 20px"><span style="font-size: 72px; line-height: 1.1"><span lang="he" dir="rtl">אמת</span></span><span style="font-size: 20px; color: #9DB3B8">emet · verità</span></div>
+<div style="display: flex; align-items: baseline; gap: 20px"><span style="font-size: 72px; line-height: 1.1; color: rgba(233,241,242,.3)"><span lang="he" dir="rtl">מת</span></span><span style="font-size: 20px; color: #8AA2A8">met · morto</span></div>
 </div>
 <div style="flex: 999 1 520px; min-width: 0">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">PERCHÉ EMET</p>
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1.08">Una parola sulla fronte del golem.</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 46px); line-height: 1.08">Una parola sulla fronte del golem.</h2>
 <p style="margin: 24px 0 0; font-size: 18px; color: #C6D5D8">Nella leggenda ebraica il golem prende vita grazie alla parola <em>emet</em>, «verità», scritta sulla sua fronte. Quando diventa una forza ingovernabile basta cancellarne una lettera: resta <em>met</em>, «morto», e la creatura torna argilla. La verità non sta sulla fronte della macchina: è giudizio umano.</p>
 <a href="chi-siamo.html" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 20px; font-weight: 600; font-size: 15px; color: #F4A05A">Leggi il manifesto →</a>
 </div>
 </section>
 
 <section style="background: #0A1A20; border-top: 1px solid rgba(94,200,214,.16); border-bottom: 1px solid rgba(94,200,214,.16)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
 <div style="flex: 1 1 560px">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">IL GRANDE RISCHIO</p>
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1.1">Quattro deleghe che non dobbiamo concedere, <em style="color: #F4A05A">quattro atrofie</em>.</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 46px); line-height: 1.1">Quattro deleghe che non dobbiamo concedere, <em style="color: #F4A05A">quattro atrofie</em>.</h2>
 </div>
 <div style="flex: 1 1 380px">
 <p style="margin: 0; font-size: 18px; color: #B9CBCF">Comprendere, valutare, creare, sentire. Ogni volta che deleghiamo all’IA una facoltà nostra, rischiamo di perderne l’esercizio.</p>
@@ -100,9 +115,9 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </section>
 
 <section class="grid-bg" style="border-bottom: 1px solid rgba(94,200,214,.16)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">DOVE INTERVENIAMO</p>
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1.1">Un sistema d’azione integrato.</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 46px); line-height: 1.1">Un sistema d’azione integrato.</h2>
 <div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 20px">
 <a href="ambiti.html" style="flex: 1 1 250px; display: block; background: rgba(13,33,41,.92); border: 1px solid rgba(94,200,214,.25); padding: 28px"><div style="font-family: Newsreader, Georgia, serif; font-size: 26px">Educazione</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Formazione e manufatti didattici con le scuole.</p></a>
 <a href="ambiti.html" style="flex: 1 1 250px; display: block; background: rgba(13,33,41,.92); border: 1px solid rgba(94,200,214,.25); padding: 28px"><div style="font-family: Newsreader, Georgia, serif; font-size: 26px">Ricerca</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Rischi, ricadute e modelli con università e centri di ricerca.</p></a>
@@ -112,10 +127,10 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
 <div style="flex: 1 1 520px">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">FORMAZIONE</p>
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1.1">Capire l’IA. Governarla. Insegnarla.</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 46px); line-height: 1.1">Capire l’IA. Governarla. Insegnarla.</h2>
 </div>
 <div style="flex: 1 1 420px">
 <p style="margin: 0; font-size: 18px; color: #B9CBCF">Percorsi per la scuola: docenti, dirigenti, personale ATA e studenti. La comprensione profonda dell’IA non è riservata ai soli docenti STEM: spiegate nel modo giusto, le sue basi tecnologiche possono essere comprese da tutti.</p>
@@ -127,28 +142,32 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 <div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
 <a href="rete.html" style="flex: 1 1 320px; font-size: 16px; color: #B9CBCF">In rete con <strong style="color: #E9F1F2; font-weight: 600">VisiOnAir ETS</strong>, associazione culturale, e <strong style="color: #E9F1F2; font-weight: 600">Formaline</strong>, ente di formazione.</a>
 <div style="display: flex; align-items: center; gap: 32px">
-<div style="background: #FFFFFF; padding: 10px; border-radius: 2px"><img src="assets/visionair-logo.jpg" alt="Logo VisiOnAir" style="display: block; height: 72px; width: auto"></div>
-<div style="background: #FFFFFF; padding: 10px; border-radius: 2px"><img src="assets/formaline-logo.png" alt="Logo Formaline" style="display: block; height: 72px; width: auto"></div>
+<div style="background: #FFFFFF; padding: 10px; border-radius: 2px"><img src="assets/visionair-logo.jpg" width="160" height="197" loading="lazy" alt="Logo VisiOnAir" style="display: block; height: 72px; width: auto"></div>
+<div style="background: #FFFFFF; padding: 10px; border-radius: 2px"><img src="assets/formaline-logo.png" width="500" height="189" loading="lazy" alt="Logo Formaline" style="display: block; height: 72px; width: auto"></div>
 </div>
 </div>
 </section>
 
 <section class="grid-bg" style="position: relative; overflow: hidden">
-<div aria-hidden="true" style="position: absolute; left: -30px; bottom: -80px; font-family: Newsreader, Georgia, serif; font-size: 340px; line-height: 1; color: rgba(224,122,31,.07)">אמת</div>
-<div style="max-width: 1000px; margin: 0 auto; padding: 120px 32px; position: relative">
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 52px; line-height: 1.08">L’IA è un’innovazione dirompente, ma non è <em style="color: #F4A05A">intelligente</em>.</h2>
+<div aria-hidden="true" style="position: absolute; left: -30px; bottom: -80px; font-family: Newsreader, Georgia, serif; font-size: 340px; line-height: 1; color: rgba(224,122,31,.07)"><span lang="he" dir="rtl">אמת</span></div>
+<div style="max-width: 1000px; margin: 0 auto; padding: clamp(48px, 9vw, 120px) 32px; position: relative">
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 52px); line-height: 1.08">L’IA è un’innovazione dirompente, ma non è <em style="color: #F4A05A">intelligente</em>.</h2>
 <p style="margin: 28px 0 0; max-width: 760px; font-size: 19px; color: #B9CBCF">D’altronde nessuna delle grandi innovazioni dirompenti, come il fuoco, la macchina a vapore, l’energia elettrica, internet, ha mai avuto bisogno di essere <em>intelligente</em> per cambiare il corso della storia umana. Dobbiamo imparare a usarla in modo che migliori il nostro percorso evolutivo.</p>
 <a href="contatti.html" style="margin-top: 36px; background: #E07A1F; color: #07141A; font-weight: 600; font-size: 15px; padding: 15px 26px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 2px">Parliamone</a>
 </div>
 </section>
 
-<footer style="background: #07141A; border-top: 1px solid rgba(94,200,214,.16); font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; color: #8AA2A8">
+</main>
+
+<footer class="site-footer" style="background: #07141A; border-top: 1px solid rgba(94,200,214,.16); font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #8AA2A8">
 <div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between">
 <span>EMET · Think tank su IA, educazione e società</span>
 <span>In rete con VisiOnAir ETS e Formaline</span>
 <span>Napoli · 2026</span>
+<a href="privacy.html">Privacy</a>
 </div>
 </footer>
 </div>
+<script src="assets/emet.js" defer></script>
 </body>
 </html>

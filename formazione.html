@@ -3,12 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EMET — Formazione</title>
-<meta name="description" content="EMET, think tank su intelligenza artificiale, educazione e società. In rete con VisiOnAir ETS e Formaline.">
+<title>EMET — Formazione sull’IA per la scuola</title>
+<meta name="description" content="Percorsi di formazione sull’IA per la scuola: docenti, dirigenti, personale ATA e studenti. Capire l’IA, governarla, insegnarla.">
+<link rel="canonical" href="https://porofoskini.github.io/emet-site/formazione.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="EMET">
+<meta property="og:title" content="EMET — Formazione sull’IA per la scuola">
+<meta property="og:description" content="Percorsi di formazione sull’IA per la scuola: docenti, dirigenti, personale ATA e studenti. Capire l’IA, governarla, insegnarla.">
+<meta property="og:url" content="https://porofoskini.github.io/emet-site/formazione.html">
+<meta property="og:image" content="https://porofoskini.github.io/emet-site/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/emet-icona.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#07141A">
+<link rel="stylesheet" href="assets/emet.css">
 <style>
 body{margin:0;background:#07141A}
 a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
@@ -17,38 +28,41 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 <style>html{scroll-behavior:smooth} img{max-width:100%}</style>
 </head>
 <body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
 <div style="background: #07141A; color: #E9F1F2; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 <header style="background: #07141A; color: #E9F1F2; font-family: Inter, system-ui, sans-serif; border-bottom: 1px solid rgba(94,200,214,.16)">
-<nav style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<nav aria-label="Principale" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="index.html" style="display: flex; align-items: center; gap: 14px; color: #E9F1F2; text-decoration: none" aria-label="EMET, home">
 <svg width="34" height="40" viewBox="30 4 100 152" aria-hidden="true"><circle cx="80" cy="38" r="24" fill="none" stroke="#E9F1F2" stroke-width="9"></circle><circle cx="80" cy="29" r="7" fill="#E07A1F"></circle><path d="M36 150 L44 78 Q45 72 51 72 H109 Q115 72 116 78 L124 150" fill="none" stroke="#E9F1F2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 <span style="font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 26px; letter-spacing: 6px"><span style="color: #E07A1F">E</span>MET</span>
 </a>
-<div style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 14px; font-weight: 500; letter-spacing: .02em">
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principale">Menu</button>
+<div class="nav-links" id="menu-principale" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 14px; font-weight: 500; letter-spacing: .02em">
 <a href="chi-siamo.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Chi siamo</a>
 <a href="pensiero.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Il pensiero</a>
 <a href="ambiti.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Ambiti</a>
-<a href="formazione.html" style="text-decoration: none; padding: 12px 0; color: #F4A05A">Formazione</a>
+<a href="formazione.html" aria-current="page" style="text-decoration: none; padding: 12px 0; color: #F4A05A">Formazione</a>
 <a href="rete.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">La rete</a>
 <a href="contatti.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Contatti</a>
 </div>
-<a href="contatti.html" style="font-size: 14px; font-weight: 600; padding: 11px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border: 1px solid #E07A1F; color: #F4A05A; border-radius: 2px; text-decoration: none">Collabora con noi</a>
+<a href="contatti.html" class="nav-cta" style="font-size: 14px; font-weight: 600; padding: 11px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border: 1px solid #E07A1F; color: #F4A05A; border-radius: 2px; text-decoration: none">Richiedi un percorso</a>
 </nav>
 </header>
+<main id="contenuto">
 
 <section class="grid-bg" style="border-bottom: 1px solid rgba(94,200,214,.16)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-end">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px clamp(48px, 9vw, 88px); display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-end">
 <div style="flex: 1 1 520px">
 <p style="margin: 0 0 20px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">FORMAZIONE</p>
-<h1 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.02">Capire l’IA. Governarla. Insegnarla.</h1>
+<h1 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(34px, 8vw, 64px); line-height: 1.02">Capire l’IA. Governarla. Insegnarla.</h1>
 <p style="margin: 28px 0 0; font-size: 18px; color: #C6D5D8">Percorsi per docenti, personale ATA e studenti che uniscono scienza, cultura umanistica e laboratorio. L’obiettivo è costruire in ogni scuola una comunità capace di usare l’IA in modo efficace, critico e responsabile, e di trasmettere questa capacità a colleghi e studenti.</p>
 </div>
 <blockquote style="flex: 1 1 360px; margin: 0; padding: 28px 32px; border-left: 2px solid #E07A1F; background: rgba(13,33,41,.92); font-family: Newsreader, Georgia, serif; font-style: italic; font-size: 24px; line-height: 1.35">«Non ci chiediamo se usare l’IA a scuola, ma come usarla perché faccia pensare di più, non di meno.»</blockquote>
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 104px 32px 88px">
-<h2 style="margin: 0 0 44px; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 44px">Il nostro approccio</h2>
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px clamp(48px, 9vw, 88px)">
+<h2 style="margin: 0 0 44px; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 44px)">Il nostro approccio</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 40px">
 <div style="flex: 1 1 460px; border-top: 2px solid #E07A1F; padding-top: 20px"><div style="font-family: Newsreader, Georgia, serif; font-size: 26px">Prima si capisce, poi si usa</div><p style="margin: 10px 0 0; font-size: 16px; color: #B9CBCF">Il termine “intelligenza” è fuorviante. Come il fuoco, la macchina a vapore o l’elettricità, l’IA non ha bisogno di essere intelligente per cambiare il mondo.</p></div>
 <div style="flex: 1 1 460px; border-top: 2px solid rgba(94,200,214,.5); padding-top: 20px"><div style="font-family: Newsreader, Georgia, serif; font-size: 26px">La scienza è per tutti</div><p style="margin: 10px 0 0; font-size: 16px; color: #B9CBCF">Reti neurali, spazi semantici, Large Language Model: con una formazione chiara e non superficiale sono alla portata di ogni insegnante, non solo dei docenti STEM.</p></div>
@@ -58,33 +72,33 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </section>
 
 <section style="border-top: 1px solid rgba(94,200,214,.16); background: #0A1A20">
-<div style="max-width: 1200px; margin: 0 auto; padding: 104px 32px">
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 44px">I percorsi</h2>
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px">
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 44px)">I percorsi</h2>
 <div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5EC8D6">DOCENTI E ATA</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Formare i formatori</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Comprensione profonda dell’IA e manufatti con team di agenti; nascono i referenti interni.</p></div>
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5EC8D6">TUTTO IL PERSONALE</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Fondamenti, etica e normativa</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Opportunità, rischi e regole sui casi reali, fino a una policy d’istituto sull’IA.</p></div>
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5EC8D6">DOCENTI</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Didattica personalizzata e inclusiva</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Materiali differenziati e accessibili, supporto a BES e DSA, senza delegare il giudizio pedagogico.</p></div>
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5EC8D6">ATA E STAFF DEL DIRIGENTE</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Organizzazione scolastica</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Documenti, comunicazione e programmazione nel pieno rispetto del GDPR.</p></div>
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5EC8D6">DOCENTI E ATA</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Navigazione sicura e cittadinanza digitale</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Deepfake e contenuti sintetici, fact-checking, protezione dei dati.</p></div>
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5EC8D6">DOCENTI CON I LORO STUDENTI</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Laboratori sul campo in classe</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Docenti e studenti progettano e sperimentano insieme un manufatto didattico.</p></div>
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5EC8D6">AMBITO ARTISTICO</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">IA e linguaggi visivi</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">L’IA come strumento di sperimentazione creativa nelle arti visive.</p></div>
-<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(224,122,31,.45); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F4A05A">SU MISURA</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Il percorso della vostra scuola</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Componiamo i percorsi a partire da questi ambiti. Arte, musica e comunicazione sono sempre affrontate attraverso l’IA. Ogni percorso si chiude con un manufatto concreto.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5EC8D6">DOCENTI E ATA</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Formare i formatori</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Comprensione profonda dell’IA e manufatti con team di agenti; nascono i referenti interni.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5EC8D6">TUTTO IL PERSONALE</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Fondamenti, etica e normativa</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Opportunità, rischi e regole sui casi reali, fino a una policy d’istituto sull’IA.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5EC8D6">DOCENTI</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Didattica personalizzata e inclusiva</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Materiali differenziati e accessibili, supporto a BES e DSA, senza delegare il giudizio pedagogico.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5EC8D6">ATA E STAFF DEL DIRIGENTE</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Organizzazione scolastica</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Documenti, comunicazione e programmazione nel pieno rispetto del GDPR.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5EC8D6">DOCENTI E ATA</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Navigazione sicura e cittadinanza digitale</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Deepfake e contenuti sintetici, fact-checking, protezione dei dati.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5EC8D6">DOCENTI CON I LORO STUDENTI</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Laboratori sul campo in classe</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Docenti e studenti progettano e sperimentano insieme un manufatto didattico.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(94,200,214,.2); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5EC8D6">AMBITO ARTISTICO</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">IA e linguaggi visivi</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">L’IA come strumento di sperimentazione creativa nelle arti visive.</p></div>
+<div style="flex: 1 1 340px; padding: 28px; border: 1px solid rgba(224,122,31,.45); background: #07141A"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F4A05A">SU MISURA</div><div style="font-family: Newsreader, Georgia, serif; font-size: 24px; margin-top: 10px">Il percorso della vostra scuola</div><p style="margin: 8px 0 0; font-size: 15px; color: #9DB3B8">Componiamo i percorsi a partire da questi ambiti. Arte, musica e comunicazione sono sempre affrontate attraverso l’IA. Ogni percorso si chiude con un manufatto concreto.</p></div>
 </div>
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 104px 32px 88px">
-<h2 style="margin: 0 0 44px; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 44px">Come lavoriamo in aula</h2>
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px clamp(48px, 9vw, 88px)">
+<h2 style="margin: 0 0 44px; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 44px)">Come lavoriamo in aula</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 40px">
 <div style="flex: 1 1 320px"><div style="font-family: Newsreader, Georgia, serif; font-size: 24px">Capire prima di usare</div><p style="margin: 10px 0 0; font-size: 16px; color: #B9CBCF">Molti meccanismi dei modelli linguistici hanno radice linguistica: un docente di lettere, arte o filosofia non è un partecipante “non tecnico”, è un protagonista. Nessun prerequisito informatico, nessuno sconto sulla comprensione.</p></div>
 <div style="flex: 1 1 320px"><div style="font-family: Newsreader, Georgia, serif; font-size: 24px">Dal singolo chatbot ai team di agenti</div><p style="margin: 10px 0 0; font-size: 16px; color: #B9CBCF">Insegniamo a progettare flussi di lavoro in cui più agenti specializzati pianificano, producono, revisionano e si correggono a vicenda, sempre sotto supervisione umana.</p></div>
 </div>
 <p style="margin: 56px 0 20px; font-size: 17px; color: #C6D5D8"><strong style="color: #E9F1F2; font-weight: 600">Il laboratorio al centro.</strong> Docenti e studenti lavorano allo stesso tavolo:</p>
 <div style="display: flex; flex-wrap: wrap; gap: 1px; background: rgba(94,200,214,.2); border: 1px solid rgba(94,200,214,.2)">
-<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F4A05A">CAPIRE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">La domanda di partenza e gli strumenti adatti.</p></div>
-<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F4A05A">PROGETTARE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">L’attività e il manufatto da realizzare.</p></div>
-<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F4A05A">REALIZZARE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">Il manufatto prende forma e si prova in classe.</p></div>
-<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F4A05A">VERIFICARE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">Si valutano gli esiti e si documenta il lavoro.</p></div>
+<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F4A05A">CAPIRE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">La domanda di partenza e gli strumenti adatti.</p></div>
+<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F4A05A">PROGETTARE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">L’attività e il manufatto da realizzare.</p></div>
+<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F4A05A">REALIZZARE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">Il manufatto prende forma e si prova in classe.</p></div>
+<div style="flex: 1 1 220px; background: #0B1C23; padding: 24px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F4A05A">VERIFICARE</div><p style="margin: 8px 0 0; font-size: 15px; color: #C6D5D8">Si valutano gli esiti e si documenta il lavoro.</p></div>
 </div>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 24px 40px; font-size: 15px; color: #B9CBCF">
 <p style="flex: 1 1 280px; margin: 0"><strong style="color: #E9F1F2; font-weight: 600">Affiancamento.</strong> Prima il docente osserva, poi conduce con il formatore al fianco.</p>
@@ -94,9 +108,9 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </section>
 
 <section style="border-top: 1px solid rgba(94,200,214,.16); background: #0A1A20">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 96px) 32px; display: flex; flex-wrap: wrap; gap: 56px">
 <div style="flex: 1 1 480px">
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 40px">Strumenti, privacy e tutela</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 40px)">Strumenti, privacy e tutela</h2>
 <p style="margin: 20px 0 0; font-size: 16px; color: #C6D5D8">Lavoriamo con i principali sistemi di IA generativa (ChatGPT, Claude, Gemini, NotebookLM, generatori di immagini, strumenti di editing assistito), usati in logica di sistema e non di singolo comando. Quando sono coinvolti studenti, in gran parte minorenni, seguiamo regole condivise con la scuola prima di iniziare:</p>
 <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C6D5D8">
 <div style="border-left: 2px solid #E07A1F; padding-left: 16px">servizi compatibili con l’età degli studenti, secondo le condizioni d’uso</div>
@@ -107,7 +121,7 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 <p style="margin: 28px 0 0; font-family: Newsreader, Georgia, serif; font-size: 22px; line-height: 1.35">L’IA è potente ma priva di intelligenza cognitiva: la responsabilità, etica e giuridica, resta interamente umana.</p>
 </div>
 <div style="flex: 1 1 380px">
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 40px">Riferimenti normativi</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 40px)">Riferimenti normativi</h2>
 <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 14px; font-size: 15px; color: #B9CBCF">
 <div><strong style="color: #E9F1F2; font-weight: 600">DM 166/2025</strong> · Linee guida per l’introduzione dell’IA nelle scuole</div>
 <div><strong style="color: #E9F1F2; font-weight: 600">AI Act, Legge 132/2025, GDPR</strong> · il quadro europeo e nazionale su IA e dati</div>
@@ -120,13 +134,17 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </div>
 </section>
 
-<footer style="background: #07141A; border-top: 1px solid rgba(94,200,214,.16); font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; color: #8AA2A8">
+</main>
+
+<footer class="site-footer" style="background: #07141A; border-top: 1px solid rgba(94,200,214,.16); font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #8AA2A8">
 <div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between">
 <span>EMET · Think tank su IA, educazione e società</span>
 <span>In rete con VisiOnAir ETS e Formaline</span>
 <span>Napoli · 2026</span>
+<a href="privacy.html">Privacy</a>
 </div>
 </footer>
 </div>
+<script src="assets/emet.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://porofoskini.github.io/emet-site/sitemap.xml

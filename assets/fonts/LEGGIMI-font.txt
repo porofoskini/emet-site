@@ -1,0 +1,2 @@
+Font ospitati localmente (subset latin e latin-ext), scaricati da Google Fonts:
+Newsreader, Inter, JetBrains Mono. Licenza: SIL Open Font License 1.1 (https://openfontlicense.org).

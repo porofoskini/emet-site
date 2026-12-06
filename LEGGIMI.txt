@@ -1,9 +1,9 @@
-EMET — sito web (bozza)
+EMET — sito web
 
-Sito statico: 9 pagine HTML, nessun programma da installare.
+Sito statico: pagine HTML, nessun programma da installare.
 Per vederlo: aprire index.html nel browser.
-Per pubblicarlo: caricare l'intera cartella (pagine + cartella assets) sullo spazio web.
-I caratteri tipografici (Newsreader, Inter, JetBrains Mono) arrivano da Google Fonts: serve la connessione.
+Per pubblicarlo: caricare l'intera cartella sullo spazio web.
+Nessuna risorsa esterna: i font (Newsreader, Inter, JetBrains Mono, licenza OFL) sono in assets/fonts.
 
 Pagine
   index.html            Home
@@ -15,7 +15,21 @@ Pagine
   formazione.html       Formazione
   rete.html             La rete (VisiOnAir ETS, Formaline)
   contatti.html         Contatti
+  privacy.html          Informativa privacy (bozza da validare)
+  404.html              Pagina non trovata
 
-Ancora da completare (cercare le parentesi quadre nelle pagine)
-  [EMAIL EMET]          contatti.html
-  Foto dei membri       persone.html (ora mostra le iniziali)
+File di supporto
+  assets/emet.css       Font locali, focus, hover, regole mobile
+  assets/emet.js        Menu mobile
+  assets/og-image.jpg   Anteprima per condivisione social (1200x630)
+  sitemap.xml, robots.txt
+
+Se cambia l'indirizzo del sito (dominio proprio):
+  sostituire https://porofoskini.github.io/emet-site/ in sitemap.xml, robots.txt,
+  404.html (tag base) e nei tag canonical / og: di ogni pagina.
+
+Ancora da completare
+  [EMAIL EMET]                              contatti.html
+  [DA COMPLETARE: denominazione e recapito] privacy.html (titolare del trattamento)
+  Foto dei membri                           persone.html (ora mostra le iniziali)
+  Dati dell'ente (denominazione, sede, CF/P.IVA) nel footer, se EMET è un soggetto giuridico

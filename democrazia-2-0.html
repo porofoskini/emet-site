@@ -4,11 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EMET — Democrazia 2.0</title>
-<meta name="description" content="EMET, think tank su intelligenza artificiale, educazione e società. In rete con VisiOnAir ETS e Formaline.">
+<meta name="description" content="Democrazia 2.0: alfabetizzazione mediatica «a valanga» per la cittadinanza digitale. Un progetto EMET.">
+<link rel="canonical" href="https://porofoskini.github.io/emet-site/democrazia-2-0.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="EMET">
+<meta property="og:title" content="EMET — Democrazia 2.0">
+<meta property="og:description" content="Democrazia 2.0: alfabetizzazione mediatica «a valanga» per la cittadinanza digitale. Un progetto EMET.">
+<meta property="og:url" content="https://porofoskini.github.io/emet-site/democrazia-2-0.html">
+<meta property="og:image" content="https://porofoskini.github.io/emet-site/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/emet-icona.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#07141A">
+<link rel="stylesheet" href="assets/emet.css">
 <style>
 body{margin:0;background:#07141A}
 a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
@@ -17,38 +28,41 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 <style>html{scroll-behavior:smooth} img{max-width:100%}</style>
 </head>
 <body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
 <div style="background: #07141A; color: #E9F1F2; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 <header style="background: #07141A; color: #E9F1F2; font-family: Inter, system-ui, sans-serif; border-bottom: 1px solid rgba(94,200,214,.16)">
-<nav style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<nav aria-label="Principale" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="index.html" style="display: flex; align-items: center; gap: 14px; color: #E9F1F2; text-decoration: none" aria-label="EMET, home">
 <svg width="34" height="40" viewBox="30 4 100 152" aria-hidden="true"><circle cx="80" cy="38" r="24" fill="none" stroke="#E9F1F2" stroke-width="9"></circle><circle cx="80" cy="29" r="7" fill="#E07A1F"></circle><path d="M36 150 L44 78 Q45 72 51 72 H109 Q115 72 116 78 L124 150" fill="none" stroke="#E9F1F2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 <span style="font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 26px; letter-spacing: 6px"><span style="color: #E07A1F">E</span>MET</span>
 </a>
-<div style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 14px; font-weight: 500; letter-spacing: .02em">
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principale">Menu</button>
+<div class="nav-links" id="menu-principale" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 14px; font-weight: 500; letter-spacing: .02em">
 <a href="chi-siamo.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Chi siamo</a>
 <a href="pensiero.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Il pensiero</a>
-<a href="ambiti.html" style="text-decoration: none; padding: 12px 0; color: #F4A05A">Ambiti</a>
+<a href="ambiti.html" aria-current="page" style="text-decoration: none; padding: 12px 0; color: #F4A05A">Ambiti</a>
 <a href="formazione.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Formazione</a>
 <a href="rete.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">La rete</a>
 <a href="contatti.html" style="text-decoration: none; padding: 12px 0; color: #E9F1F2">Contatti</a>
 </div>
-<a href="contatti.html" style="font-size: 14px; font-weight: 600; padding: 11px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border: 1px solid #E07A1F; color: #F4A05A; border-radius: 2px; text-decoration: none">Collabora con noi</a>
+<a href="contatti.html" class="nav-cta" style="font-size: 14px; font-weight: 600; padding: 11px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border: 1px solid #E07A1F; color: #F4A05A; border-radius: 2px; text-decoration: none">Richiedi un percorso</a>
 </nav>
 </header>
+<main id="contenuto">
 
 <section class="grid-bg" style="border-bottom: 1px solid rgba(94,200,214,.16)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px 96px">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 88px) 32px clamp(48px, 9vw, 96px)">
 <a href="ambiti.html" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .14em; color: #5EC8D6; min-height: 44px; display: inline-flex; align-items: center">← AMBITI D’AZIONE · SOCIETÀ</a>
-<p style="margin: 24px 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .16em; color: #F4A05A">UN PROGETTO EMET</p>
-<h1 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 76px; line-height: 1">Democrazia 2.0</h1>
+<p style="margin: 24px 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .16em; color: #F4A05A">UN PROGETTO EMET</p>
+<h1 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(34px, 8vw, 76px); line-height: 1">Democrazia 2.0</h1>
 <p style="margin: 20px 0 0; max-width: 760px; font-family: Newsreader, Georgia, serif; font-size: 30px; line-height: 1.3; color: #C6D5D8">Alfabetizzazione mediatica «a valanga» per la cittadinanza digitale.</p>
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 104px 32px 88px; display: flex; flex-wrap: wrap; gap: 56px">
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px clamp(48px, 9vw, 88px); display: flex; flex-wrap: wrap; gap: 56px">
 <div style="flex: 1 1 320px">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">GLI OBIETTIVI</p>
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.1">Cittadini capaci di leggere il digitale.</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 40px); line-height: 1.1">Cittadini capaci di leggere il digitale.</h2>
 </div>
 <div style="flex: 999 1 520px; min-width: 0; font-size: 18px; color: #C6D5D8">
 <p style="margin: 0">Democrazia 2.0 vuole offrire un’educazione critica e profonda su democrazia, comunicazione e influenza del digitale, per difendere il diritto all’informazione e la comprensione reciproca da disinformazione, filter bubble ed echo chamber, polarizzazione e odio in rete.</p>
@@ -57,7 +71,7 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </section>
 
 <section style="border-top: 1px solid rgba(94,200,214,.16); border-bottom: 1px solid rgba(94,200,214,.16); background: #0A1A20">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 96px) 32px">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">I TEMI</p>
 <div style="display: flex; flex-wrap: wrap; gap: 1px; background: rgba(94,200,214,.2); border: 1px solid rgba(94,200,214,.2); margin-top: 24px">
 <div style="flex: 1 1 200px; background: #0B1C23; padding: 28px"><div style="font-family: Newsreader, Georgia, serif; font-size: 22px; line-height: 1.2">Democrazia e digitale</div><p style="margin: 10px 0 0; font-size: 14px; color: #9DB3B8">Sfide, opportunità, nuove forme di partecipazione.</p></div>
@@ -69,10 +83,10 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 104px) 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 420px">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .18em; color: #5EC8D6">IL METODO</p>
-<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.1">Educazione a valanga.</h2>
+<h2 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(28px, 6.4vw, 40px); line-height: 1.1">Educazione a valanga.</h2>
 <p style="margin: 20px 0 0; font-size: 18px; color: #C6D5D8">Un gruppo di giovani ambasciatori riceve una formazione approfondita e gratuita. Ciascuno di loro forma a sua volta altri studenti, che possono diventare i formatori di domani: anno dopo anno, la conoscenza si propaga.</p>
 </div>
 <div style="flex: 1 1 380px; display: flex; justify-content: center">
@@ -91,19 +105,23 @@ a{color:#E9F1F2;text-decoration:none}a:hover{color:#5EC8D6}
 </section>
 
 <section style="border-top: 1px solid rgba(94,200,214,.16)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 9vw, 72px) 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
 <p style="margin: 0; font-family: Newsreader, Georgia, serif; font-size: 28px">Vuoi saperne di più su Democrazia 2.0?</p>
 <a href="contatti.html" style="background: #E07A1F; color: #07141A; font-weight: 600; font-size: 15px; padding: 15px 26px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 2px">Parliamone</a>
 </div>
 </section>
 
-<footer style="background: #07141A; border-top: 1px solid rgba(94,200,214,.16); font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .06em; color: #8AA2A8">
+</main>
+
+<footer class="site-footer" style="background: #07141A; border-top: 1px solid rgba(94,200,214,.16); font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .06em; color: #8AA2A8">
 <div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between">
 <span>EMET · Think tank su IA, educazione e società</span>
 <span>In rete con VisiOnAir ETS e Formaline</span>
 <span>Napoli · 2026</span>
+<a href="privacy.html">Privacy</a>
 </div>
 </footer>
 </div>
+<script src="assets/emet.js" defer></script>
 </body>
 </html>
