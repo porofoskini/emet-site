@@ -7,7 +7,8 @@ Nessuna risorsa esterna: i font (Newsreader, Inter, JetBrains Mono, licenza OFL)
 
 Pagine
   index.html            Home
-  chi-siamo.html        Chi siamo (manifesto, come lavoriamo)
+  scuola.html           Scuola (destinatari, metodo, attività)
+  chi-siamo.html        Il progetto (manifesto, come lavoriamo)
   persone.html          Le persone
   pensiero.html         Il pensiero (deleghe e atrofie, epistemia, quadri internazionali)
   ambiti.html           Ambiti d'azione
