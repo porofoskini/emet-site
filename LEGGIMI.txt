@@ -29,7 +29,7 @@ Se cambia l'indirizzo del sito (dominio proprio):
   404.html (tag base) e nei tag canonical / og: di ogni pagina.
 
 Ancora da completare
-  [EMAIL EMET]                              contatti.html
+  Email EMET                                contatti.html (per ora solo il contatto VisiOnAir)
   [DA COMPLETARE: denominazione e recapito] privacy.html (titolare del trattamento)
   Foto dei membri                           persone.html (ora mostra le iniziali)
   Dati dell'ente (denominazione, sede, CF/P.IVA) nel footer, se EMET è un soggetto giuridico
